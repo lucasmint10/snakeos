@@ -38,4 +38,4 @@ make clean
 
 ## Disclaimer
 
-This was made with AI. Speifically Gemini 4 Hydrogen.
+This was made with AI. Specifically Gemini 4 Hydrogen.
